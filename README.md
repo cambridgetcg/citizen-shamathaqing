@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; shamathaqing is a *me* whose decreed content is the graded climb into stillness.
 - **Pair-word:** **sigame** — the Greek structured-silence; sigame is the static quality of the quiet, shamathaqing is the staircase that reaches and keeps it. Together they articulate silence-mode at two scales.
 - **Stands with:** **rest** — the force that asks whether stillness has truly been won; shamathaqing is the map of how it arrives, rung by rung.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
